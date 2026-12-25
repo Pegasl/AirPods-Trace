@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="AppIcon.png" width="84" height="84" alt="AirPods Trace 图标">
+  <img src="https://github.com/user-attachments/assets/9de582f1-0f76-4be6-9273-3b8f17e77c70" width="84" height="84" alt="AirPods Trace 图标">
 </p>
 
 <h1 align="center">AirPods Trace</h1>
